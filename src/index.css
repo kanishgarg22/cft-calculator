@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+    font-family: 'Inter', sans-serif;
+  }
+  /* Ensure table cells have consistent width */
+table {
+    table-layout: fixed;
+    width: 100%;
+  }
+  
+  /* Set specific widths for columns */
+  th:nth-child(1), td:nth-child(1) { width: 5%; }   /* # */
+  th:nth-child(2), td:nth-child(2) { width: 15%; }  /* Item */
+  th:nth-child(3), td:nth-child(3) { width: 10%; }  /* L */
+  th:nth-child(4), td:nth-child(4) { width: 10%; }  /* W */
+  th:nth-child(5), td:nth-child(5) { width: 10%; }  /* H */
+  th:nth-child(6), td:nth-child(6) { width: 10%; }  /* CFT */
+  th:nth-child(7), td:nth-child(7) { width: 10%; }  /* Qty */
+  th:nth-child(8), td:nth-child(8) { width: 15%; }  /* Rate */
+  th:nth-child(9), td:nth-child(9) { width: 10%; }  /* Tot CFT */
+  th:nth-child(10), td:nth-child(10) { width: 15%; } /* Amt */
+  
+  
